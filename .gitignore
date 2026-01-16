@@ -4,3 +4,7 @@ build/
 # Python stuff
 __pycache__
 .venv
+
+# Directories to mess around in
+playground/
+sandbox/
